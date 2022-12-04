@@ -23,7 +23,7 @@ Understand how system design are evaluated in the interviews, how to best manage
 Typically 2 to 8 sessions.
 
 ## Behavior Question Interviews
-Prepare full prose based on your real experiences to showcase your past situation handling and experience, confidently answer common STAR question and learn about the technique to generalize and adapt your prepared stories for follow-up and variations. Behavior question is extremely important and like System Design, the correct answer is not obvious. Having conducted more than 500 interviews, and personally aced 16/18 of my staff/principal level interviews earlier in 2022, BQ training is my most popular lesson. 
+Prepare full prose based on your real experiences to showcase your past situation handling and experience, confidently answer common STAR question and learn about the technique to generalize and adapt your prepared stories for follow-up and variations. Behavior question is extremely important and like System Design, the correct answer is not obvious. Having conducted more than 500 interviews, and personally aced more than eight my staff/principal level interviews earlier in 2022, BQ training is my most popular lesson. 
 Typically 3 - 6 sessions. 
 
 ## Career Growth
