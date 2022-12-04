@@ -10,23 +10,23 @@ Interview and Career Training by Desmond Zhou
 
 # Areas of Training
 
-*Initial Consultation*
+## Initial Consultation
 During our initial consultation, I will learn about your need by first answer your prepared list of questions. I will then use a combination of mini mock and going through your background to develop a coaching plan focused on your need, your gaps, and scale it to your budget.
 Typically starting with just 1 session.
 
-*Coding Interviews Preparation* 
+## Coding Interviews Preparation
 I test your coding ability to help find gaps to focus on and tune your leetcode plan to make the most of your time. Going beyond just writing code. Much of the coding interview also deals with presentation, code walkthrough and problem solving during the interview. Go beyond just writing code silently to leave a good impression. 
 Typically 1 to 4 sessions.
 
-*System Design Interviews*
+## System Design Interviews
 Understand how system design are evaluated in the interviews, how to best manage time, structure answers, and what are the knowledge and technical topics to focus on. System Design is a topic which isn't well known from just ready books and peer mocking, getting a highly experienced senior engineering leader is most helpful, and this topic is my most proud coaching topic. 
 Typically 2 to 8 sessions.
 
-*Behavior Question Interviews* 
+## Behavior Question Interviews
 Prepare full prose based on your real experiences to showcase your past situation handling and experience, confidently answer common STAR question and learn about the technique to generalize and adapt your prepared stories for follow-up and variations. Behavior question is extremely important and like System Design, the correct answer is not obvious. Having conducted more than 500 interviews, and personally aced 16/18 of my staff/principal level interviews earlier in 2022, BQ training is my most popular lesson. 
 Typically 3 - 6 sessions. 
 
-*Career Growth* 
+## Career Growth
 Making the most of internship, ramping up at a new role, building influence and managing up, promotion, or engineering team leadership. I offer mentorship for engineers and technologists at all levels. Having grown my own career from SDE I to a Principal Engineer. Having done many hundreds of hours of mentoring and speaking about my approaches. I will be able to tailor the program based on your specific need. 
 Starts with 1 sessions.
 
@@ -38,4 +38,6 @@ The intent of my paid sessions is to act as a filter and an incentive rather tha
 # Preparation
 To engage me for career mentorship, please contact me on LinkedIn: [Desmond Zhou (LinkedIn)](https://www.linkedin.com/in/desmondzhou/)
 
-For more free resources: [Desmond Zhou (Youtube)](https://www.youtube.com/@DesmondZhou)
+For public lessons release in English and Chinese: [Desmond Zhou (Youtube)](https://www.youtube.com/@DesmondZhou)
+
+
