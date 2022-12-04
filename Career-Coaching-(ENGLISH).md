@@ -37,4 +37,5 @@ The intent of my paid sessions is to act as a filter and an incentive rather tha
 
 # Preparation
 To engage me for career mentorship, please contact me on LinkedIn: [Desmond Zhou (LinkedIn)](https://www.linkedin.com/in/desmondzhou/)
+
 For more free resources: [Desmond Zhou (Youtube)](https://www.youtube.com/@DesmondZhou)
