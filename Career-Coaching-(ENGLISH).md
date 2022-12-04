@@ -5,7 +5,7 @@ Interview and Career Training by Desmond Zhou
 - Experience in both start-up and tech giants, front-end and backend in multiple domain.
 - Grown my own career from SDE I to Principal Engineer as a top performer.
 - Conducted more than 500 rounds of interview, trainer for interview and recruiter.
-- As a successful job seeker, got more than 12 offers with a 2 month preparation early 2022, all staff and PE level offers in top firms.
+- As a successful job seeker, got more than 8 offers with a 2 month preparation early 2022, all staff and PE level offers in top firms.
 - More than 8 years of mentorship and career coaching experience, more than 400 hours of mentorship in company, community and paid engagements.
 
 # Areas of Training
